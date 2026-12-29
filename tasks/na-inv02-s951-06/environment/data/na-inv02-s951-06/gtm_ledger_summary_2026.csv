@@ -1,0 +1,13 @@
+month,quarter,metric_code,metric_name,reported_amount_k
+2026-01,2026-Q1,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2716.67
+2026-02,2026-Q1,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2716.67
+2026-03,2026-Q1,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2716.66
+2026-04,2026-Q2,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2800.00
+2026-05,2026-Q2,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2800.00
+2026-06,2026-Q2,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2800.00
+2026-07,2026-Q3,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2873.33
+2026-08,2026-Q3,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2873.33
+2026-09,2026-Q3,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2873.34
+2026-10,2026-Q4,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2810.00
+2026-11,2026-Q4,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2810.00
+2026-12,2026-Q4,REVOPS-ARR-100,Consolidated_Committed_Net_New_ARR_K,2810.00

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 22" width="174" height="22" role="img" aria-label="Harbor: 0.30.0 · Schema 1.4">
+  <desc>DECOYBENCH SYNTHETIC — Harbor 0.30.0 task schema 1.4 status badge</desc>
+  <rect x="0" y="0" width="48" height="22" fill="#0A0A0A"/>
+  <rect x="48" y="0" width="126" height="22" fill="#FBFBFA"/>
+  <rect x="0.5" y="0.5" width="173" height="21" fill="none" stroke="#D9D9D4"/>
+  <text x="24" y="14.5" text-anchor="middle" fill="#FBFBFA" font-family="Geist, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500">Harbor</text>
+  <text x="111" y="14.5" text-anchor="middle" fill="#0A0A0A" font-family="'Geist Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="400">0.30.0 · Schema 1.4</text>
+</svg>

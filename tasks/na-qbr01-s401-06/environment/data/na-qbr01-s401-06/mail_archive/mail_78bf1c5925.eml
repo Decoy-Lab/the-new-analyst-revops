@@ -1,0 +1,18 @@
+Message-ID: <mail_78bf1c5925@mail.examplecloud.example>
+Date: Sun, 16 Aug 2026 17:40:00 +0000
+From: treasury-remittance@examplecloud.example
+To: ar-cash-application@examplecloud.example
+Subject: Settled Customer Wire Advice WIRE-2026-212 - Cobalt Logistics #547
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+X-Synthetic-Notice: DECOYBENCH SYNTHETIC
+
+TREASURY SETTLED CUSTOMER WIRE ADVICE
+
+Wire ID: WIRE-2026-212 (Final Settlement)
+Originating Bank: Global Treasury Clearing Corp
+Settled Customer Value Date: 2026-08-16
+Remitting Customer Account(s): Cobalt Logistics #547
+Net Cash Credited to Operating Account: USD 26,455.00
+Correspondent Bank Lifting Fee Deducted in Transit: USD 45.00
+Memo: Customer omitted invoice numbers on SWIFT message; reconcile by customer entity & gross USD 26,500.00.

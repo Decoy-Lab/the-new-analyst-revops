@@ -1,0 +1,16 @@
+Message-ID: <mail_e8f3222800@mail.examplecloud.example>
+Date: Fri, 04 Sep 2026 10:15:00 +0000
+From: payments-eng@examplecloud.example
+To: finance-ops@examplecloud.example
+Subject: Gateway Endpoint v2 Cutover Complete (FIN-388)
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+X-Synthetic-Notice: DECOYBENCH SYNTHETIC
+
+Finance Ops,
+
+ExamplePay gateway endpoints migrated to v2 today under FIN-388. New gateway transaction
+references use prefix 'epay2_tx_' and UTC offset timestamps (+00:00 instead of Z).
+Settlement timing and customer payment initiation semantics are unchanged.
+
+Payments Engineering
