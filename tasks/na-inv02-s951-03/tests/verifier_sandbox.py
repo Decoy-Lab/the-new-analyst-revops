@@ -1,6 +1,6 @@
 """Hardened Subprocess Sandbox & OOXML / LibreOffice Security Layer for Verifiers.
 
-DECOYBENCH SYNTHETIC
+DECOY LAB SYNTHETIC
 DECOYBENCH_CANARY_V1::9f4c2e1a-7b8d-4e3a-91c6-5d2f8a4b1e90::DO_NOT_TRAIN
 
 Self-contained stdlib + `openpyxl` module (also copied verbatim to `/tests/verifier_sandbox.py`

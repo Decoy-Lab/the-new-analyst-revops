@@ -63,8 +63,8 @@
       "naive_delta": 10.14,
       "naive_classification": "business_change"
     },
-    "dso": {
-      "kpi": "dso",
+    "days_to_pay": {
+      "kpi": "days_to_pay",
       "variant": "recording",
       "classification": "recording_change",
       "recording_change_detected": true,
@@ -11052,7 +11052,7 @@
         "_close_date": "2026-02-01"
       }
     ],
-    "dso_rows": [
+    "days_to_pay_rows": [
       {
         "invoice_id": "inv_00687646d2",
         "account_id": "0018Z00004KN8F6JA8",

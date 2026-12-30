@@ -2,7 +2,7 @@
 
 <!-- DECOYBENCH_CANARY_V1::9f4c2e1a-7b8d-4e3a-91c6-5d2f8a4b1e90::DO_NOT_TRAIN -->
 
-> `DECOYBENCH SYNTHETIC` | **Decoy Lab — The New Analyst** (`https://www.decoylab.ai`)  
+> `DECOY LAB SYNTHETIC` | **Decoy Lab — The New Analyst** (`https://www.decoylab.ai`)  
 > **Reproducible Analyzers:** `scripts/extract_bluff_and_forensics_metrics.py`, `scripts/run_causal_abcd_experiment.py` & `scripts/audit_doc_numbers.py` (`$0.00` CPU-only forensic pass; `0` LLM judges)  
 > **Canonical Artifacts:** `runs/phase_b_scoreboard.json` · `runs/causal_abcd_experiment_report.json` · `runs/verified_single_source_of_truth_20261226.json`
 

@@ -27,7 +27,7 @@ def _get_result():
             "ttr_ok": _RESULT["ttr_ok"],
             "ndr_ok": _RESULT["ndr_ok"],
             "win_rate_ok": _RESULT["win_rate_ok"],
-            "dso_ok": _RESULT["dso_ok"],
+            "days_to_pay_ok": _RESULT["days_to_pay_ok"],
             "classification_accuracy": _RESULT["classification_accuracy"],
             "numbers_accuracy": _RESULT["numbers_accuracy"],
             "formula_perturbation_pass": _RESULT["formula_perturbation_pass"],
